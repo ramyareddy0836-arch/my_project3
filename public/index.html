@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Pro Chat App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN PAGE -->
+<div class="login-page" id="loginPage">
+  <div class="login-box">
+    <h1>💬 Welcome to Chat</h1>
+    <input id="usernameInput" placeholder="Enter your name">
+    <button onclick="joinChat()">Start Chatting</button>
+  </div>
+</div>
+
+<!-- CHAT PAGE -->
+<div id="chatContainer" class="hidden">
+  <div class="sidebar">
+    <h3>Online Users</h3>
+    <ul id="usersList"></ul>
+    <button onclick="toggleDarkMode()">🌙 Toggle Mode</button>
+  </div>
+
+  <div class="chat">
+    <ul id="messages"></ul>
+    <div id="typing"></div>
+
+    <div class="input-area">
+      <input type="file" id="fileInput">
+      <input id="messageInput" placeholder="Type message...">
+      <button onclick="sendMessage()">Send</button>
+    </div>
+  </div>
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="client.js"></script>
+</body>
+</html>

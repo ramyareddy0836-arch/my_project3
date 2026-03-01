@@ -1,0 +1,112 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(135deg, #6c5ce7, #00cec9);
+  }
+  
+  .hidden { display: none; }
+  
+  /* Login Page */
+  .login-page {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .login-box {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+  }
+  
+  .login-box input {
+    padding: 10px;
+    width: 80%;
+    margin: 10px 0;
+  }
+  
+  .login-box button {
+    padding: 10px 20px;
+    background: #6c5ce7;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  
+  /* Chat Layout */
+  #chatContainer {
+    display: flex;
+    height: 100vh;
+    background: white;
+  }
+  
+  .sidebar {
+    width: 25%;
+    background: #2d3436;
+    color: white;
+    padding: 15px;
+  }
+  
+  .chat {
+    width: 75%;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  #messages {
+    list-style: none;
+    flex: 1;
+    overflow-y: auto;
+    padding: 10px;
+  }
+  
+  #messages li {
+    padding: 10px;
+    margin: 5px;
+    border-radius: 10px;
+    max-width: 60%;
+  }
+  
+  .sent {
+    background: #6c5ce7;
+    color: white;
+    align-self: flex-end;
+  }
+  
+  .received {
+    background: #dfe6e9;
+  }
+  
+  .input-area {
+    display: flex;
+    padding: 10px;
+    gap: 5px;
+  }
+  
+  #messageInput {
+    flex: 1;
+    padding: 8px;
+  }
+  
+  /* Dark Mode */
+  .dark {
+    background: #1e1e1e !important;
+    color: white !important;
+  }
+  
+  .dark .sidebar {
+    background: #111 !important;
+  }
+  
+  .dark .chat {
+    background: #2c2c2c !important;
+  }
+  
+  .dark #messages li.received {
+    background: #444 !important;
+    color: white !important;
+  }
